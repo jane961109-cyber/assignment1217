@@ -1,0 +1,52 @@
+
+/* 網頁背景 */
+body {
+  background-color: #F4F6EF;
+  color: #405A43;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* 標題 */
+h1 {
+  color: #668562;
+}
+
+/* 運勢結果 */
+#result {
+  color: #557553;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* 運勢說明 */
+#message {
+  color: #84927F;
+}
+
+/* 幸運數字 */
+#number {
+  color: #C18B55;
+  font-weight: bold;
+}
+
+/* 特殊祝福 */
+#special {
+  color: #718B6B;
+}
+
+/* 抽籤按鈕 */
+button {
+  background-color: #718B6B;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* 滑鼠移到按鈕時 */
+button:hover {
+  background-color: #557553;
+}
